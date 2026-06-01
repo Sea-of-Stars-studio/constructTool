@@ -71,7 +71,7 @@ const i18n = {
         BTN_DELETE: '删除',
         
         // 底部
-        FOOTER_SPONSOR: '赞助我们',
+        FOOTER_SPONSOR: '反馈',
         FOOTER_ICP: '赣ICP备2026005549号-1',
         FOOTER_CDN: 'Esa分站',
         
@@ -157,7 +157,7 @@ const i18n = {
         BTN_DELETE: 'Delete',
         
         // Footer
-        FOOTER_SPONSOR: 'Sponsor Us',
+        FOOTER_SPONSOR: 'Report Bug',
 
         // Download page
         DL_PAGE_TITLE: 'Download Construct Addon',
